@@ -1,0 +1,50 @@
+.card {
+    background-color: gainsboro;
+    padding: 2rem;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    width: 320px;
+    
+}
+.card2 {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 13px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 250px;
+
+}
+
+.balance {
+    color: #4CAF50;
+    font-size: 48px;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+
+.btn {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+.btn:hover {
+    opacity: 0.9; 
+}
+
+
+.deposit-btn {
+    background-color: #4CAF50;
+    margin-bottom: 15px; 
+}
+
+.withdraw-btn {
+    background-color: #F44336;
+}
